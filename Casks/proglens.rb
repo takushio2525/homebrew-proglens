@@ -1,7 +1,7 @@
 # progLens のリリースの小道具が書く（手で直さない）
 cask "proglens" do
-  version "0.1.27"
-  sha256 "d0b1403978daead82323afbc7a757ed6755e8bcd2564f9de8d1b50b692e79c0f"
+  version "0.1.28"
+  sha256 "abb2cb72aba33623628c7d75816c7b9c90819763f19e9d8c4334c7bcd7d8fe2a"
 
   url "https://github.com/takushio2525/proglens-releases/releases/download/v#{version}/progLens-#{version}-macos-arm64.zip"
   name "progLens"
